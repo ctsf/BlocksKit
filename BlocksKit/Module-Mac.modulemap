@@ -12,7 +12,6 @@ framework module BlocksKit {
     module Foundation {
       // if we get any more than two this should become an umbrella
       header "NSCache+BlocksKit.h"
-      header "NSURLConnection+BlocksKit.h"
       link framework "Foundation"
       export Dynamic
       export *
